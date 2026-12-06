@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "current": "structures/topological-sort/02-topological-sort",
+  "current": "structures/topological-sort-dfs/01-topological-sort",
   "drills": {
     "structures/insertion-sort-linked-list/01-insert-into-sorted": {
       "rung": 5,
@@ -1063,6 +1063,34 @@
         {
           "at": "2026-11-07T22:16:23.376Z",
           "rung": 5,
+          "event": "pass"
+        }
+      ]
+    },
+    "structures/topological-sort-dfs/01-topological-sort": {
+      "rung": 4,
+      "cleared": 3,
+      "failStreak": 0,
+      "hints": 0,
+      "regressions": 0,
+      "rung5StartedAt": null,
+      "rung5Seconds": null,
+      "rung7StartedAt": null,
+      "rung7Seconds": null,
+      "log": [
+        {
+          "at": "2026-11-11T16:10:50.918Z",
+          "rung": 1,
+          "event": "pass"
+        },
+        {
+          "at": "2026-11-11T16:13:49.501Z",
+          "rung": 2,
+          "event": "pass"
+        },
+        {
+          "at": "2026-11-11T19:57:06.081Z",
+          "rung": 3,
           "event": "pass"
         }
       ]

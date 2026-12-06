@@ -27,15 +27,14 @@ export function topologicalSort(graph: Adjacency): number[] {
         stack.pop();
         state[v] = 2;
         finished.push(v);
-        continue;
-      }
-
-      const w = graph[v]![frame.nextEdge]!;
-      TODO("record that this outgoing edge has been examined");
-      if (state[w] === 1) return [];
-      if (state[w] === 0) {
-        state[w] = 1;
-        stack.push({ vertex: w, nextEdge: 0 });
+      } else {
+        const w = graph[v]![frame.nextEdge]!;
+        frame.nextEdge++;
+        if (state[w] === 1) return [];
+        if (state[w] === 0) {
+          state[w] = 1;
+          stack.push({ vertex: w, nextEdge: 0 });
+        }
       }
     }
   }

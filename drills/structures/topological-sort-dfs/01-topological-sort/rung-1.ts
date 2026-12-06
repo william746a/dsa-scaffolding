@@ -26,7 +26,7 @@ export function topologicalSort(graph: Adjacency): number[] {
       if (frame.nextEdge === graph[v]!.length) {
         stack.pop();
         state[v] = 2;
-        finished.push(TODO("identify the vertex whose outgoing work is complete"));
+        finished.push(v);
         continue;
       }
 
